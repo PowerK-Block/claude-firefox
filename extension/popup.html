@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><title>Claude-Konnektor</title><link rel="stylesheet" href="ui.css">
+<body class="popup">
+<h1 id="status" role="status">Status wird geladen</h1>
+<p id="hint" class="muted" hidden></p>
+<div class="actions"><button id="pause"></button><button id="reconnect" hidden>Neu verbinden</button></div>
+<section style="margin-top:12px"><button id="share" class="main"></button><p id="sharehint" class="muted" style="margin:8px 0 0"></p></section>
+<section><strong>Erlaubte Websites</strong><ul id="sites"></ul></section>
+<section><label><input type="checkbox" id="all"><span>Alle Websites ohne Rückfrage erlauben<br><span class="muted">Claude handelt dort mit deinen Anmeldungen. Nur kurz und bewusst einschalten.</span></span></label></section>
+<script src="popup.js"></script>
+</body></html>

@@ -1,0 +1,14 @@
+{
+  "name": "claude-firefox-connector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Inoffizieller Konnektor: Claude steuert dein echtes Firefox über MCP",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "setup": "node install.js",
+    "remove": "node install.js --uninstall",
+    "lint": "npx --yes web-ext lint --source-dir extension",
+    "build": "npx --yes web-ext build --source-dir extension --artifacts-dir dist --overwrite-dest",
+    "test": "node test/e2e.js"
+  }
+}
